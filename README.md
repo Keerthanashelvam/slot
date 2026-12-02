@@ -144,7 +144,7 @@ Execute the program using runserver command.
 
 
 ## OUTPUT
-![alt text](<Screenshot (37).png>)
+![alt text](image.png)
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
